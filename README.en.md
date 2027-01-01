@@ -14,7 +14,7 @@
 - **It works on its own.** BetterPixel alone is a complete program. You don't need to install anything else first.
 - **The whole source is here,** core and interface, so this one repository is enough to build it.
 - **It should open** Photoshop files (.psd).
-- **Project files** end in `.bpsd`.
+- **Project files** end in `.bps`.
 
 The rest of the family: [BetterFilm](https://github.com/FELIXDAD/BetterFilm) (video editing), [BetterVector](https://github.com/FELIXDAD/BetterVector) (vector design), [BetterMesh](https://github.com/FELIXDAD/BetterMesh) (3d), [BetterColor](https://github.com/FELIXDAD/BetterColor) (color grading).
 
