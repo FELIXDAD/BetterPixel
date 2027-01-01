@@ -14,7 +14,7 @@
 - **单独也能用。**只下载 BetterPixel 就是一个完整的软件，不用先装别的。
 - **源码放在这里，是完整的。**核心和界面都在，只用这一个仓库就能编译出来。
 - **打算能直接打开**Photoshop 的文件（.psd）。
-- **工程文件**的后缀是 `.bpixel`。
+- **工程文件**的后缀是 `.bpsd`。
 
 同一家的还有：[BetterFilm](https://github.com/FELIXDAD/BetterFilm)（剪辑）、[BetterVector](https://github.com/FELIXDAD/BetterVector)（矢量设计）、[BetterMesh](https://github.com/FELIXDAD/BetterMesh)（三维）、[BetterColor](https://github.com/FELIXDAD/BetterColor)（调色）。
 
