@@ -16,7 +16,7 @@
 - **打算能直接打开**Photoshop 的文件（.psd）。
 - **工程文件**的后缀是 `.bps`。
 
-同一家的还有：[BetterProduction](https://github.com/FELIXDAD/BetterProduction)（剪辑）、[BetterVector](https://github.com/FELIXDAD/BetterVector)（矢量设计）、[BetterBlend](https://github.com/FELIXDAD/BetterBlend)（三维）、[BetterColor](https://github.com/FELIXDAD/BetterColor)（调色）。
+同一家的还有：[BetterProduction](https://github.com/FELIXDAD/BetterProduction)（剪辑）、[BetterArtboard](https://github.com/FELIXDAD/BetterArtboard)（矢量设计）、[BetterBlend](https://github.com/FELIXDAD/BetterBlend)（三维）、[BetterLeonardo](https://github.com/FELIXDAD/BetterLeonardo)（调色）。
 
 ## 许可证
 

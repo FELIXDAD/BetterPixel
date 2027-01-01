@@ -16,7 +16,7 @@
 - **It should open** Photoshop files (.psd).
 - **Project files** end in `.bps`.
 
-The rest of the family: [BetterProduction](https://github.com/FELIXDAD/BetterProduction) (video editing), [BetterVector](https://github.com/FELIXDAD/BetterVector) (vector design), [BetterBlend](https://github.com/FELIXDAD/BetterBlend) (3d), [BetterColor](https://github.com/FELIXDAD/BetterColor) (color grading).
+The rest of the family: [BetterProduction](https://github.com/FELIXDAD/BetterProduction) (video editing), [BetterArtboard](https://github.com/FELIXDAD/BetterArtboard) (vector design), [BetterBlend](https://github.com/FELIXDAD/BetterBlend) (3d), [BetterLeonardo](https://github.com/FELIXDAD/BetterLeonardo) (color grading).
 
 ## License
 
